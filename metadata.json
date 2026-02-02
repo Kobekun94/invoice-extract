@@ -1,0 +1,7 @@
+{
+  "name": "Hệ thống Trích xuất Hóa đơn AI",
+  "description": "Ứng dụng tự động hóa quy trình nhập liệu hóa đơn bằng AI, trích xuất thông tin chi tiết và xuất dữ liệu sang Excel.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
